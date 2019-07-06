@@ -1,8 +1,3 @@
-# Veniqa Open Source E-commerce Framework
-
-Veniqa (Originally Veniqa New York) was a New York based fashion retail startup that served consumers in South Asian countries to shop from luxury western brands.
-Upon its demise, the tech platform that powered Veniqa has been open sourced as a 100% customizable framework under the MIT License.
-
 ## The Suite
 * API Server for Management Applications | [Code](https://github.com/Viveckh/Veniqa/tree/master/management-server) | [Demo](https://veniqa-admin-server-prod.azurewebsites.net)
 * API Server for Shopping Applications | [Code](https://github.com/Viveckh/Veniqa/tree/master/shopping-server) | [Demo](https://veniqa-client-server-prod.azurewebsites.net)
